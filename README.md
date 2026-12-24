@@ -66,3 +66,11 @@ Hobsbawm, E. J. (1952). The machine breakers. *Past & Present, 1*, 57–70. http
 Trevino, C. (2026). *Appropriation or refusal: What a volunteer movement gains and loses when it takes up generative AI* (Version 1.0) [Undergraduate capstone paper, New York University]. Zenodo. https://doi.org/10.5281/zenodo.25593730
 
 Tufekci, Z. (2017). *Twitter and tear gas: The power and fragility of networked protest*. Yale University Press. https://www.twitterandteargas.org
+
+## License and citation
+
+This note is © 2026 Ciarán Trevino and licensed under [CC BY 4.0](LICENSE): share it, translate it or build on it, as long as you give credit. The integrations it describes live in their own repositories under the MIT license.
+
+To cite it:
+
+Trevino, C. (2026). *Appropriation on the bench* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25594192

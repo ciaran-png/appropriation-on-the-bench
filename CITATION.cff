@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you cite this note, please use the reference below."
+title: "Appropriation on the bench"
+authors:
+  - family-names: Trevino
+    given-names: Ciaran
+    affiliation: New York University
+version: "1.0"
+date-released: "2026-12-24"
+doi: 10.5281/zenodo.25594192
+license: CC-BY-4.0
+url: "https://github.com/ciaran-png/appropriation-on-the-bench"
+preferred-citation:
+  type: generic
+  title: "Appropriation on the bench"
+  authors:
+    - family-names: Trevino
+      given-names: Ciaran
+      affiliation: New York University
+  year: 2026
+  version: "1.0"
+  doi: 10.5281/zenodo.25594192
+  publisher:
+    name: Zenodo

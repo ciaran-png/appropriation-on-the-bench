@@ -63,6 +63,6 @@ Han, H. (2014). *How organizations develop activists: Civic associations and lea
 
 Hobsbawm, E. J. (1952). The machine breakers. *Past & Present, 1*, 57–70. https://doi.org/10.1093/past/1.1.57
 
-Trevino, C. (2026). *Appropriation or refusal: What a volunteer movement gains and loses when it takes up generative AI* [Unpublished capstone paper]. School of Professional Studies, New York University.
+Trevino, C. (2026). *Appropriation or refusal: What a volunteer movement gains and loses when it takes up generative AI* (Version 1.0) [Undergraduate capstone paper, New York University]. Zenodo. https://doi.org/10.5281/zenodo.25593730
 
 Tufekci, Z. (2017). *Twitter and tear gas: The power and fragility of networked protest*. Yale University Press. https://www.twitterandteargas.org
